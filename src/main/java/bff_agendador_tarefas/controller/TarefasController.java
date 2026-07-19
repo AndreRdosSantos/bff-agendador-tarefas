@@ -49,7 +49,7 @@ public class TarefasController {
 
     @GetMapping
     @Operation(summary = "Buscar lista de Tarefas por Email de Usuário",
-            description = "Busca list de tarefa cadastradas por usuário")
+            description = "Busca lista de tarefa cadastradas por usuário")
     @ApiResponse(responseCode = "200", description = "Tarefas encontradas")
     @ApiResponse(responseCode = "500", description = "Erro de servidor")
     public ResponseEntity<List<TarefasDTOResponse>> buscaTarefasPorEmail(@RequestHeader(name = "Authorization", required = false) String token){
